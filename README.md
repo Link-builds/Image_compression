@@ -9,7 +9,7 @@ A lossless image compression codec written from scratch in modern C++17.
 [![C++](https://img.shields.io/badge/C%2B%2B-17-blue)](#)
 [![CMake](https://img.shields.io/badge/CMake-red)](#)
 [![stb_image](https://img.shields.io/badge/stb_image-green)](#)
-[![Build](https://github.com)](https://github.com)
+[![Cross-platform build](https://github.com/Link-builds/Image_compression/actions/workflows/build.yml/badge.svg)](https://github.com/Link-builds/Image_compression/actions/workflows/build.yml)
 
 </div>
 
